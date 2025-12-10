@@ -1,0 +1,2 @@
+DEC 11 10:23:45 ubuntu sshd[12345]: Failed password for root from 192.168.1.14 port 52314
+,DEC 11 10:25:02 ubuntu sshd[12365]: Accepted password for root from 192.168.1.18 port 44322
